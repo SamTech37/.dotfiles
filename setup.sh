@@ -28,6 +28,18 @@ APT_PACKAGES=(
     htop
     btop    
     net-tools
+    traceroute
+    mtr-tiny
+    iw
+    ethtool
+    iputils-arping
+    tcpdump
+    iperf3
+    nmap
+    bind9-dnsutils
+    whois
+    netcat-openbsd
+    socat
     python-is-python3
     pip
     subversion

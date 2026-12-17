@@ -21,9 +21,6 @@ which rtk             # Verify correct binary
 
 ⚠️ **Name collision**: If `rtk gain` fails, you may have reachingforthejack/rtk (Rust Type Kit) installed instead.
 
-## Hook-Based Usage
+## Prefix Every Command
 
-All other commands are automatically rewritten by the Claude Code hook.
-Example: `git status` → `rtk git status` (transparent, 0 tokens overhead)
-
-Refer to CLAUDE.md for full command reference.
+Prefix every shell command with `rtk`, including each command in a `&&` or `;` chain (`rtk git add . && rtk git commit -m "msg"`). RTK filters the output of commands it knows and passes the rest through unchanged, so the prefix is always safe. Type it yourself instead of leaving it to the rewrite hook: in auto mode a command the hook changes after review can be refused.

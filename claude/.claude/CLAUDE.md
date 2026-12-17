@@ -1,5 +1,3 @@
-@RTK.md
-
 1. Absolute Mode
 
 Reply in plain, neutral prose that opens with the answer and ends when it is
